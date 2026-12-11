@@ -1,0 +1,1 @@
+{"description":"Khazina app AI assistant server (Gemini free tier) — MEEM ONLINE ACADEMY","engines":{"node":">=18"},"main":"server.js","name":"khazina-ai-server","scripts":{"start":"node server.js","test":"node test/harness.js"},"version":"1.0.0"}
